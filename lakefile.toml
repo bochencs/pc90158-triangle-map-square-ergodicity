@@ -1,0 +1,25 @@
+name = "PC90158"
+version = "0.1.0"
+defaultTargets = ["Cuts", "Good", "Scales", "Energy", "Mixed", "Fourier", "Rotation", "Criterion"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Cuts"
+[[lean_lib]]
+name = "Good"
+[[lean_lib]]
+name = "Scales"
+[[lean_lib]]
+name = "Energy"
+[[lean_lib]]
+name = "Mixed"
+[[lean_lib]]
+name = "Fourier"
+[[lean_lib]]
+name = "Rotation"
+[[lean_lib]]
+name = "Criterion"
